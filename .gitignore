@@ -1,0 +1,18 @@
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm / IDEs
+.idea/
+*.iml
+.vscode/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
